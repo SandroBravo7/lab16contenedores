@@ -1,0 +1,11 @@
+{
+    "name": "contenedor-node",
+    "version": "1.0.0",
+    "description": "Ejemplo de Nodej.js dentro de un contenedor",
+    "author": "Jorge Chicana",
+    "main": "app.js",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^5.1.0"
+    }
+}
